@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NotepadPlusWeb</title>
+<meta name="theme-color" content="#424147">
+<link rel="icon" href="img/app.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="css/metro.css">
+<link rel="stylesheet" href="css/icons.css">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body class="loading">
+<header id="titlebar"><b><img class="logo" src="img/app.svg" alt="NotepadPlusWeb" title="NotepadPlusWeb"></b><nav id="tabs"></nav></header>
+<div id="toolbar" role="toolbar"></div>
+<main>
+  <aside id="side" hidden><div class="side-head"><b></b><button type="button" title="Fermer">×</button></div><div class="side-body"></div></aside>
+  <div id="center">
+    <div id="incbar" hidden><button id="incClose" type="button" title="Fermer">×</button><input placeholder="Recherche incrémentale" spellcheck="false"><button id="incPrev" type="button">Précédent</button><button id="incNext" type="button">Suivant</button><label class="choice"><input type="checkbox" id="incCase">Casse</label></div>
+    <div id="views">
+      <section id="view0" class="eview"><div class="tabbar" role="tablist"></div><div class="editor"></div></section>
+      <section id="view1" class="eview" hidden><div class="tabbar" role="tablist"></div><div class="editor"></div></section>
+      <canvas id="docmap" hidden></canvas>
+    </div>
+    <div id="resultsPane" hidden><div class="rhead"><b class="grow">Résultats de recherche</b><button id="resClear" type="button">Effacer</button><button id="resClose" type="button">×</button></div><div id="resultsBody"></div></div>
+  </div>
+</main>
+<footer><span id="stLang" class="grow"></span><span id="stRec">● REC</span><span id="stLen"></span><span id="stPos"></span><button id="stEol" type="button" title="Fin de ligne"></button><button id="stEnc" type="button" title="Encodage"></button><button id="stIns" type="button" title="Insertion / remplacement"></button></footer>
+<div id="fdlg" hidden></div>
+<div id="toasts" aria-live="polite"></div>
+<div id="printArea"></div>
+<script src="vendor/ace/ace.js"></script>
+<script src="vendor/ace/ext-language_tools.js"></script>
+<script src="vendor/ace/ext-modelist.js"></script>
+<script src="vendor/ace/ext-static_highlight.js"></script>
+<script src="js/util.js"></script>
+<script src="js/encoding.js"></script>
+<script src="js/hash.js"></script>
+<script src="js/languages.js"></script>
+<script src="js/documents.js"></script>
+<script src="js/settings.js"></script>
+<script src="js/files.js"></script>
+<script src="js/edit.js"></script>
+<script src="js/search.js"></script>
+<script src="js/view.js"></script>
+<script src="js/tools.js"></script>
+<script src="js/macros.js"></script>
+<script src="js/menus.js"></script>
+<script src="js/statusbar.js"></script>
+</body>
+</html>
